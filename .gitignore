@@ -1,0 +1,25 @@
+# KiCad lock files
+~*.lck
+
+# KiCad backup files
+*-backups/
+*.bak
+*.kicad_sch-bak
+*-rescue.*
+_autosave-*
+rescue-backup/
+.history/
+
+# KiCad cache
+fp-info-cache
+*-cache.lib
+
+# Build artifacts
+*.zip
+
+# Legacy files
+Atreus62*
+_autosave-Atreus62*
+
+# Claude Code internal
+.claude/

@@ -1,0 +1,9 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "NRF24L01_") (type "KiCad") (uri "/home/mae/Documents/PCB-esp/NRF24L01_") (options "") (descr ""))
+	(lib (name "MaeLid") (type "KiCad") (uri "/home/mae/Documents/PCB-esp/MaeLid.pretty") (options "") (descr ""))
+	(lib (name "nice-nano") (type "KiCad") (uri "/home/mae/Documents/PCB-esp/nice-nano.pretty") (options "") (descr ""))
+	(lib (name "key") (type "KiCad") (uri "/home/mae/Documents/PCB-esp/key.pretty") (options "") (descr ""))
+	(lib (name "footprints") (type "KiCad") (uri "/home/mae/Documents/PCB-esp/footprints.pretty") (options "") (descr ""))
+	(lib (name "PMW3360") (type "KiCad") (uri "/home/mae/Documents/PCB-esp/PMW3360.pretty") (options "") (descr ""))
+)
